@@ -1,5 +1,3 @@
-# Changelogs
-
 ## Updates
 
 **2020**
