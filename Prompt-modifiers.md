@@ -1,5 +1,4 @@
 ## Modifiers
-***
 ### General
 * `/extra/`
 * `<x>`
@@ -61,7 +60,6 @@
 * `<8k>`. Inserts the key of the selected key in $[8].
 ***
 ## Arrays  
-***
 ### Array of type $[]
 This is the general array (cannot be nested).
 
