@@ -1,22 +1,30 @@
 ## Modifiers
 ***
 ### General
+* `/extra/`
 * `<x>`
 * `/noFate`
 * `/n/`
 * `/person/`
 * `/Tword/`
 * `<n>`
-* `/t/`
-* `/ts/`
-* `/ti/`
 * `/trigger/`
 * `<TA>`
 * `<TB>`
+* `/color/`
+* `/size/`
+* `/big/`
+* `<anthro>`
+* `/FeralAnthro/`
+* `/anthro/`
+* `/sens/`
+* `/sensL/`
+* `/up(x)/`
 ### Categories
 * `/any/`
 * `/anyU/`
 * `/animal/`
+* `/repeatAnimal/`
 * `/pet/`
 * `/farm/`
 * `/creature/`
@@ -26,6 +34,7 @@
 * `/bodymod/`
 * `/pokemon/`
 * `/character/`
+* `/repeatCharacter/`
 * `/food/`
 * `/bimbo/`
 ### Gender  
@@ -38,6 +47,9 @@
 * `/futa/`. Inserts text in the format of: "a futa version of ", if futa is selected.
 * `/extraFix/`. Will remove "female", "male" and "futa" from the resulting value from /extra/.
 ### Speed
+* `/t/`
+* `/ts/`
+* `/ti/`
 * `/slowly/`
 * `/rapid/`
 * `/instant/`
