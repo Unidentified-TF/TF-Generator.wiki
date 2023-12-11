@@ -1,6 +1,57 @@
+## Modifiers
+***
+### General
+* `<x>`
+* `/noFate`
+* `/n/`
+* `/person/`
+* `/Tword/`
+* `<n>`
+* `/t/`
+* `/ts/`
+* `/ti/`
+* `/trigger/`
+* `<TA>`
+* `<TB>`
+### Categories
+* `/any/`
+* `/anyU/`
+* `/animal/`
+* `/pet/`
+* `/farm/`
+* `/creature/`
+* `/alien/`
+* `/mod/`
+* `/inanimate/`
+* `/bodymod/`
+* `/pokemon/`
+* `/character/`
+* `/food/`
+* `/bimbo/`
+### Gender  
+(based on the selected gender, all will result in "", if TG is disabled)
+* `/gender/`. Inserts the selected gender ("female", "male", "futa").
+* `/genderver1/`. Inserts text in the format of: "a female/male/futa version of ".
+* `/genderver2/`. Inserts text in the format of: "girl/boy".
+* `/revgender/`. Inserts the opposite gender (if female is selected, it will return "male").
+* `/exclgenderX(Y)/`. Inserts a gender change X (number 1-2, like in genderver1), only if the selected gender change is not Y (MTF, FTM, FUTA).
+* `/futa/`. Inserts text in the format of: "a futa version of ", if futa is selected.
+* `/extraFix/`. Will remove "female", "male" and "futa" from the resulting value from /extra/.
+### Speed
+* `/slowly/`
+* `/rapid/`
+* `/instant/`
+* `/suddenly/`
+* `/permanent/`
+### To be used with arrays
+* `<1>`
+* `<8>`
+* `<8k>`
+***
 ## Arrays  
 ***
-Array of type $[], this is the general array (cannot be nested).
+### Array of type $[]
+This is the general array (cannot be nested).
 
 1. Picks and uses a random value out of this n-length array.  
 `$[1,"value1",...,"valueN"]`
@@ -19,8 +70,9 @@ Array of type $[], this is the general array (cannot be nested).
 `$[8,"key1:value1",...,"keyN:valueN"]`
 9. If TG is enabled, and it matches with the selected genderchange here (MTF, FTM, FUTA), then print out value, otherwise print other value (optional).  
 `$[9,"genderchange","value"]` or `$[9,"genderchange","value","other value"]`
----
-Array of type #{}, this is the secondary array, mostly used for puting into the general array (cannot be nested within itself).
+
+### Array of type #{}
+This is the secondary array, mostly used for puting into the general array (cannot be nested within itself).
 1. Picks and uses a random value out of this n-length array. Same as in $[1].  
 `#{1,"value1",...,"valueN"}`
 2. Picks and puts a gendered result, (auto-adds the /extraFix/ modifier). Same as $[2] (but no futa option).  
