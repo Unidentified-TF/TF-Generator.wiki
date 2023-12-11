@@ -1,36 +1,37 @@
 ## Modifiers
 ### General
-* `/extra/`
-* `<x>`
-* `/noFate`
-* `/n/`
-* `/person/`
-* `/Tword/`
-* `<n>`
-* `/trigger/`
-* `<TA>`
-* `<TB>`
-* `/color/`
-* `/size/`
-* `/big/`
-* `<anthro>`
-* `/FeralAnthro/`
-* `/anthro/`
-* `/sens/`
-* `/sensL/`
-* `/up(x)/`
+* `/extra/`. Inserts adjectives/description alongside the TFs (e.g. "big, strong"). The results are based on the selected gender(change), so no need to pair this one with any of the gender modifiers.
+* `/trigger/`. Inserts a trigger.
+* `/noFate`. Disables appending a random duration/fate to a prompt.
+* `<x>`. Disables mental/world changes and speech changes.  
+━━
+* `/n/`. Inserts a random number between 2-20 in text (e.g. "twenty").
+* `/color/`. Inserts a random color (e.g. "red").
+* `/size/`. Inserts a random size (e.g. "small", "huge").
+* `/big/`. Only inserts a random big size (e.g. "big", "gigantic").
+* `/person/`. Inserts a random person (e.g. "your best friend").
+* `/Tword/`. Inserts a trigger word (e.g. "change").  
+━━
+* `<anthro>`. Tells the generator to insert "anthro" into the /extra/. (the correct usage: "/extra/<anthro>").
+* `/FeralAnthro/`. Inserts either "feral", "anthro" or nothing. The feral and nothing options include /gender/, and the anthro option includes /extra/, so no need to include those modifiers when using /FeralAnthro/.
+* `/anthro/`. Inserts either "anthro" or nothing. The anthro option includes /extra/, and the nothing option includes /gender/, so no need to include those modifiers when using /anthro/.  
+━━
+* `/sens/`. Inserts a sensation (e.g. "Your body starts tingling").
+* `/sensL/`. Inserts a sensation with lowercase (e.g. "your body starts tingling").
+* `<n>`. Inserts a double linebreak ("\n\n").
+* `up(x)`. Capitalizes the first word in x, used on other modifiers that give lowercase results (e.g. "up(/bodymod/)").
 ### Categories
-* `/any/`
-* `/anyU/`
+* `/any/`. 
+* `/anyU/`. 
 * `/animal/`. Inserts a random animal.
 * `/repeatAnimal/`. Inserts the same animal that was last put in.
-* `/pet/`
-* `/farm/`
-* `/creature/`
-* `/alien/`
-* `/mod/`
+* `/pet/`. 
+* `/farm/`. 
+* `/creature/`. 
+* `/alien/`. 
+* `/mod/`. 
 * `/inanimate/`. Inserts a random inanimate TF.
-* `/bodymod/`
+* `/bodymod/`. 
 * `/pokemon/`. Inserts a random Pokémon.
 * `/character/`. Inserts a random character.
 * `/repeatCharacter/`. Inserts the same character that was last put in.
@@ -46,14 +47,14 @@
 * `/futa/`. Inserts text in the format of: "a futa version of ", if futa is selected.
 * `/extraFix/`. Will remove "female", "male" and "futa" from the resulting value from /extra/.
 ### Speed
-* `/t/`
-* `/ts/`
-* `/ti/`
-* `/slowly/`
-* `/rapid/`
-* `/instant/`
-* `/suddenly/`
-* `/permanent/`
+* `/t/`. 
+* `/ts/`. 
+* `/ti/`. 
+* `/slowly/`. 
+* `/rapid/`. 
+* `/instant/`. 
+* `/suddenly/`. 
+* `/permanent/`. 
 ### To be used with arrays
 * `<1>`. Inserts the result of the last value from $[1].
 * `<8>`. Inserts the value of the selected key in $[8].
