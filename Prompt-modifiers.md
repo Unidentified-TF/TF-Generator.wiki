@@ -49,14 +49,15 @@
 * `/futa/`. Inserts text in the format of: "a futa version of ", if futa is selected.
 * `/extraFix/`. Will remove "female", "male" and "futa" from the resulting value from /extra/.
 ### Speed
-* `/t/`. 
-* `/ts/`. 
-* `/ti/`. 
-* `/slowly/`. 
-* `/rapid/`. 
-* `/instant/`. 
-* `/suddenly/`. 
-* `/permanent/`. 
+* `/t/`. Inserts a random transformation speed (e.g. "slowly", "instantly").
+* `/ts/`. Inserts a random transformation speed, but with no "instantly" (e.g. "slowly", "rapidly").
+* `/ti/`. Inserts a random fast transformation speed (e.g. "rapidly", "instantly").  
+━━
+* `/slowly/`. Replaces /t/, /ts/ and /ti/ with "slowly", if present.
+* `/rapid/`. Replaces /t/, /ts/ and /ti/ with "rapidly", if present.
+* `/instant/`. Replaces /t/, /ts/ and /ti/ with "instantly", if present.
+* `/suddenly/`. Replaces /t/, /ts/ and /ti/ with "suddenly", if present.
+* `/permanent/`. Replaces /t/, /ts/ and /ti/ with "permanently", if present.
 ### To be used with arrays
 * `<1>`. Inserts the result of the last value from $[1].
 * `<8>`. Inserts the value of the selected key in $[8].
