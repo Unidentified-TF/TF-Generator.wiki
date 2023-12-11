@@ -23,20 +23,20 @@
 ### Categories
 * `/any/`
 * `/anyU/`
-* `/animal/`
-* `/repeatAnimal/`
+* `/animal/`. Inserts a random animal.
+* `/repeatAnimal/`. Inserts the same animal that was last put in.
 * `/pet/`
 * `/farm/`
 * `/creature/`
 * `/alien/`
 * `/mod/`
-* `/inanimate/`
+* `/inanimate/`. Inserts a random inanimate TF.
 * `/bodymod/`
-* `/pokemon/`
-* `/character/`
-* `/repeatCharacter/`
-* `/food/`
-* `/bimbo/`
+* `/pokemon/`. Inserts a random Pokémon.
+* `/character/`. Inserts a random character.
+* `/repeatCharacter/`. Inserts the same character that was last put in.
+* `/food/`. Inserts a random food TF.
+* `/bimbo/`. Inserts "bimbo" (default), "futa bimbo" (FUTA) and "bimboi" (male/FTM).
 ### Gender  
 (based on the selected gender, all will result in "", if TG is disabled)
 * `/gender/`. Inserts the selected gender ("female", "male", "futa").
@@ -56,9 +56,9 @@
 * `/suddenly/`
 * `/permanent/`
 ### To be used with arrays
-* `<1>`
-* `<8>`
-* `<8k>`
+* `<1>`. Inserts the result of the last value from $[1].
+* `<8>`. Inserts the value of the selected key in $[8].
+* `<8k>`. Inserts the key of the selected key in $[8].
 ***
 ## Arrays  
 ***
