@@ -1,5 +1,6 @@
 ## Modifiers
 ### General
+(The more general modifiers)
 * `/extra/`. Inserts adjectives/description alongside the TFs (e.g. "big, strong"). The results are based on the selected gender(change), so no need to pair this one with any of the gender modifiers.
 * `/trigger/`. Inserts a trigger.
 * `/noFate`. Disables appending a random duration/fate to a prompt.
@@ -21,24 +22,25 @@
 * `<n>`. Inserts a double linebreak ("\n\n").
 * `up(x)`. Capitalizes the first word in x, used on other modifiers that give lowercase results (e.g. "up(/bodymod/)").
 ### Categories
-* `/any/`. 
-* `/anyU/`. 
+(Affected by the selected gender)
+* `/any/`. Inserts a random transformation from the selected category.
+* `/anyU/`. Inserts a random transformation from the selected category, with the first word capitalized.
 * `/animal/`. Inserts a random animal.
 * `/repeatAnimal/`. Inserts the same animal that was last put in.
-* `/pet/`. 
-* `/farm/`. 
-* `/creature/`. 
-* `/alien/`. 
-* `/mod/`. 
+* `/pet/`. Inserts a random pet animal.
+* `/farm/`. Inserts a random farm animal.
+* `/creature/`. Inserts a random creature/monster.
+* `/alien/`. Inserts a random alien.
+* `/mod/`. Inserts a random animal/creature/monster.
 * `/inanimate/`. Inserts a random inanimate TF.
-* `/bodymod/`. 
+* `/bodymod/`. Inserts a random bodymod TF.
 * `/pokemon/`. Inserts a random Pokémon.
 * `/character/`. Inserts a random character.
 * `/repeatCharacter/`. Inserts the same character that was last put in.
 * `/food/`. Inserts a random food TF.
 * `/bimbo/`. Inserts "bimbo" (default), "futa bimbo" (FUTA) and "bimboi" (male/FTM).
 ### Gender  
-(based on the selected gender, all will result in "", if TG is disabled)
+(Based on the selected gender, all will result in "", if TG is disabled)
 * `/gender/`. Inserts the selected gender ("female", "male", "futa").
 * `/genderver1/`. Inserts text in the format of: "a female/male/futa version of ".
 * `/genderver2/`. Inserts text in the format of: "girl/boy".
