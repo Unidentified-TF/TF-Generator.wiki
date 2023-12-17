@@ -22,6 +22,7 @@ Generator
 
 Website
 * Gave the website a makeover.
+* Removed the visit counter (it was buggy).
 * Increased the accessibility of the website.
 * Made the transform button stay fixed in place.
 * Made the lock for the transform result, only lock the scenario, not the whole prompt.
