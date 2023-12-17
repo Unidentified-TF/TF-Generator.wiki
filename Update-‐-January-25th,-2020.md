@@ -2,9 +2,9 @@
 
 ***
 
-Website
-* Added a visit counter.
-
 Generator
 * Results are more coherent.
 * Added loads of new values.
+
+Website
+* Added a visit counter.
