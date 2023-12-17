@@ -1,16 +1,6 @@
 **What's new?**  
 
-
 ***
-
-Website 
-* Added a dark mode.
-* Added a tweet button where you can tweet your result.
-* Added a new visit counter.
-* Added a history tab where it stores your last 3 TF prompts (not characters).
-* Made the website more visually pleasing (icons, rounder edges, background, contrast, space and size).
-* Removed Discord bot invite button (currently limited).
-
 
 Generator
 * Made values and results more coherent.
@@ -32,3 +22,11 @@ Generator
 * Fixed lots of grammar and added a small grammar corrector.
 * Fixed the issue where **[redacted]** would appear occasionally for animal TFs.
 * Fixed the issue where the opposite TG results would sometimes appear.
+
+Website 
+* Added a dark mode.
+* Added a tweet button where you can tweet your result.
+* Added a new visit counter.
+* Added a history tab where it stores your last 3 TF prompts (not characters).
+* Made the website more visually pleasing (icons, rounder edges, background, contrast, space and size).
+* Removed Discord bot invite button (currently limited).
