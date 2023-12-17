@@ -1,12 +1,6 @@
 **What's new?**  
 
-
 ***
-
-Website  
-* Cleaned up and updated the website design.
-* Added a discord bot version invite button.
-* Removed the visit counter (causing long loading times).
 
 Generator
 * Results are more coherent.
@@ -20,3 +14,8 @@ Generator
 * Added TG results to Animal, Expansion, Body-mod and Food.
 * Added a modifier that gives loads more varied results.
 * Optimized.
+
+Website  
+* Cleaned up and updated the website design.
+* Added a discord bot version invite button.
+* Removed the visit counter (causing long loading times).
