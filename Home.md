@@ -29,3 +29,6 @@ Each prompt/scenario needs modifiers to work properly, and there are a good amou
 
 **2023**
 * [December 17](https://github.com/Unidentified-TF/TF-Generator/wiki/Update-%E2%80%90-December-17th,-2023)
+
+**2024**
+* [January 15](https://github.com/Unidentified-TF/TF-Generator/wiki/Update-%E2%80%90-January-15th,-2024)
